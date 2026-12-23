@@ -6,6 +6,8 @@
 go get github.com/orbit-projects/orbit-realtime-go
 ```
 
+The module declares Go 1.24.0 as its minimum version.
+
 ```go
 package main
 
